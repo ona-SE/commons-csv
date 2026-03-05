@@ -31,7 +31,7 @@ import org.junit.jupiter.api.Test;
 class JiraCsv196Test {
 
     private Reader getTestInput(final String path) {
-        return new InputStreamReader(ClassLoader.getSystemClassLoader().getResourceAsStream(path));
+        return new InputStreamReader(ClassLoader.getSystemClassLoader().getResourceAsStream(path), StandardCharsets.UTF_8);
     }
 
     @Test
